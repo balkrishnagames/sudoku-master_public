@@ -1,0 +1,27 @@
+# Sudoku Master
+
+> Classic Sudoku in your own language, from a 4x4 warm-up to a 16x16 marathon. Four levels of difficulty and a new puzzle every day.
+
+Made by Balkrishna Enterprise (Balkrishna Games). Google Play: https://play.google.com/store/apps/details?id=com.balkrishna.sudokumaster
+
+## Features
+- Five grid sizes: 4x4 for beginners and kids, 6x6 for a quick warm-up, classic 9x9, then 12x12 and 16x16 when you want a long one.
+- Easy to expert: Four difficulty levels, so every player finds a grid that is hard enough and no harder.
+- A puzzle every day: Complete the daily calendar to earn monthly and yearly rewards, with a 365-day history.
+- Help when you want it: Mistakes light up, notes track your candidates, undo is always there, and a hint shows the next step.
+
+## Questions
+- Is Sudoku Master free? Yes. Sudoku Master is free to download and play, and it shows ads. An optional premium upgrade removes the ads and gives unlimited hints.
+- Which grid sizes can I play? Five: 4x4 for beginners and kids, 6x6 for a quick warm-up, the classic 9x9, 12x12 and 16x16.
+- How hard are the puzzles? There are four difficulty levels: Easy, Medium, Hard and Expert.
+- Is there a daily puzzle? Yes. There is a new puzzle every day, and completing the daily calendar earns monthly and yearly rewards.
+- Which languages is Sudoku Master in? Twenty: English, Hindi, Gujarati, Marathi, Bengali, Tamil, Telugu, Kannada, Malayalam, Punjabi, Urdu, Arabic, Chinese, Japanese, Korean, Spanish, French, German, Portuguese and Indonesian.
+
+## Pages
+- [Privacy policy](https://balkrishnagames.github.io/sudoku-master_public/privacy-policy.html)
+- [Terms of service](https://balkrishnagames.github.io/sudoku-master_public/terms-of-service.html)
+- [Account deletion](https://balkrishnagames.github.io/sudoku-master_public/account-deletion.html)
+
+## More
+- [All games and apps by Balkrishna Games](https://balkrishnagames.github.io/)
+- Contact: balkrishnagames@gmail.com
